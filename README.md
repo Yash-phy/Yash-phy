@@ -2,7 +2,7 @@
 
 **AI/ML · Robotics · Autonomous Systems · Scientific Machine Learning**
 
-I am a graduate of ** the Indian Institute of Technology Kharagpur**, where I studied Manufacturing Science and Engineering. I am interested in understanding how intelligent systems learn, perceive, and interact with the physical world.
+I am a graduate of the **Indian Institute of Technology Kharagpur**, where I studied Manufacturing Science and Engineering. I am interested in understanding how intelligent systems learn, perceive, and interact with the physical world.
 
 My interests sit at the intersection of **machine learning, robotics, control, and computational science**. I enjoy exploring problems through mathematical modelling, computational experiments, and carefully documented implementations.
 
@@ -22,7 +22,6 @@ My interests sit at the intersection of **machine learning, robotics, control, a
 |---|---|---|
 | [Ad-hoc Teamwork: Robot Motion and Teammate Inference](https://github.com/Yash-phy/Ad-hoc-teamwork-robot-motion) | A simulation study of how a robot can infer teammate behaviour while accounting for uncertainty in its own motion and observations. Includes a joint Bayesian filter, baselines, experiments, and a technical report. | Robotics · Bayesian inference · Multi-agent systems |
 | [Schrödinger PINNs](https://github.com/Yash-phy/Schrodinger-PINNs) | A PyTorch implementation of a physics-informed neural network for the one-dimensional time-dependent Schrödinger equation, with physics-based loss terms and multiple potential configurations. | PINNs · PyTorch · Computational physics |
-| [Newbie Quantum](https://github.com/Yash-phy/newbie_quant) | A learning repository documenting an exploration of quantum mechanics. | Quantum mechanics |
 
 ## Technical interests and tools
 
